@@ -124,9 +124,9 @@
     },
     "booster": {
       "title": "Innovation Booster Future Food Farming",
-      "line": "Bis CHF 39'000 und Coaching, um eine radikale Idee zu testen.",
+      "line": "Bis CHF 39'000 inklusive Coaching, um eine radikale Idee zu testen.",
       "audience": "Alle Organisationen mit Umsetzungs- und Forschungspartner",
-      "blurb": "Das Innosuisse-Programm, das Swiss Food Research betreibt. Ausgewählte Teams erhalten bis CHF 39'000 und Coaching. Bis zu 13 geförderte Projekte pro Jahr."
+      "blurb": "Das Innosuisse-Programm, das Swiss Food Research betreibt. Ausgewählte Teams erhalten bis CHF 39'000 inklusive Coaching. Mehr als 13 geförderte Projekte pro Jahr."
     },
     "funding": {
       "title": "Förderberatung mit Antragsprüfung",
@@ -204,7 +204,7 @@
       "title": "AgrarMarktPionier",
       "line": "Sechs Monate, um eine Hofidee strukturiert am Markt zu testen.",
       "audience": "Landwirtschaftsbetriebe",
-      "blurb": "Bis zu zwölf Coachings und echte Kundengespräche. Die nächste Runde ist für 2027 geplant."
+      "blurb": "Bis zu zwölf Coachings und echte Kundengespräche. Eine neue Runde ist für 2027 möglich; der Entscheid steht noch aus."
     },
     "nextgen": {
       "title": "Next Gen",
@@ -216,18 +216,18 @@
       "title": "Events",
       "line": "Treffen Sie die Partner, Käufer und Forschenden, die Sie brauchen: an 30 Anlässen im Jahr, mit besseren Konditionen für Mitglieder.",
       "audience": "Alle",
-      "blurb": "2026 kamen 1'543 Anmeldungen an 30 Anlässe zusammen."
+      "blurb": "2026 gingen für 30 Anlässe 1'543 Anmeldungen ein."
     },
     "news": {
       "title": "Newsletter",
-      "line": "Calls, Anlässe und Trends in einer monatlichen Ausgabe, und eine Bühne, die die Arbeit der Mitglieder vor über 290 Organisationen bringt.",
+      "line": "Calls, Anlässe und Trends in einer monatlichen Ausgabe, und eine Bühne, die die Arbeit der Mitglieder vor über 270 Organisationen bringt.",
       "audience": "Alle",
       "blurb": "Monatlich: Calls, Anlässe und Trends aus dem Schweizer und internationalen Agro-Food-Sektor."
     }
   },
   "about": {
     "heading": "Services von Swiss Food Research",
-    "summary": "Swiss Food Research ist das neutrale Innovationsnetzwerk der Schweiz für Agro-Food und Ernährung. Über 290 Mitgliedsorganisationen aus Start-ups, Industrie, Forschung und öffentlicher Hand entwickeln mit uns Ideen zu Lösungen, die im Markt bestehen.",
+    "summary": "Swiss Food Research ist das neutrale Innovationsnetzwerk der Schweiz für Agro-Food und Ernährung. Über 270 Mitgliedsorganisationen aus Start-ups, Industrie, Forschung und öffentlicher Hand entwickeln mit uns Ideen zu Lösungen, die im Markt bestehen.",
     "for_whom": "Für wen",
     "more": "Mehr dazu",
     "toggle": "Alle Services als Text"
